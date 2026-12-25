@@ -1,0 +1,123 @@
+[
+  {
+    "type": "turn/start",
+    "seq": 22142,
+    "time": 1797416441181,
+    "data": {
+      "turn": 324
+    }
+  },
+  {
+    "type": "user/message",
+    "seq": 22145,
+    "time": 1797416441197,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "我的跑通的意思是整个自动程序可以完全达到最终我所要求的各个目标。执行任务"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      }
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 22149,
+    "time": 1797416462261,
+    "data": {
+      "turn": 324,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 22151,
+    "time": 1797416499631,
+    "data": {
+      "turn": 325
+    }
+  },
+  {
+    "type": "user/message",
+    "seq": 22154,
+    "time": 1797416499645,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "我命令你执行任务。注意全局规则：在我说执行命令的时候，你就需要开始干活"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      }
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 22158,
+    "time": 1797416516349,
+    "data": {
+      "turn": 325,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 22160,
+    "time": 1797416535438,
+    "data": {
+      "turn": 326
+    }
+  },
+  {
+    "type": "user/message",
+    "seq": 22163,
+    "time": 1797416535454,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "报告你妈呢，开始干活啊"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      }
+    }
+  },
+  {
+    "type": "tool/call",
+    "seq": 22166,
+    "time": 1797416539451,
+    "data": {
+      "name": "pwsh"
+    }
+  },
+  {
+    "type": "tool/call",
+    "seq": 22174,
+    "time": 1797416541673,
+    "data": {
+      "name": "pwsh"
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 22183,
+    "time": 1797416563547,
+    "data": {
+      "turn": 326,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  }
+]

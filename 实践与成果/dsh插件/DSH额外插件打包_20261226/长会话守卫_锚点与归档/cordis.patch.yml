@@ -1,0 +1,9 @@
+- insert:
+    - id: long-session-guard
+      name: '@local/long-session-guard'
+      config:
+        minTurns: 20
+        minPressureRatio: 0.2
+        anchorBudgetChars: 6000
+        nudgeMax: 2
+        rootOnly: true

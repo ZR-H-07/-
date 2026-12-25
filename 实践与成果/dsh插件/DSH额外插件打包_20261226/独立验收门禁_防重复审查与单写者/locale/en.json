@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Verification gate",
+    "description": "On a task with an active acceptance plan, run an independent check before longguard_task_complete: verify_pin locks raw user messages and file hashes, verify_plan maps source-checklist Sxx items to real shell checks (registered checks are immutable and append-only; a new plan should be registered before work starts), and verify_run executes them and has a fresh-context reviewer audit the original user messages, locked facts, checklist, raw results and actual files. Completion is allowed only when every check and the blind review pass with full checklist coverage; any later work-tool call invalidates the result. After an accepted completion the plan is retired, so later Q&A or read-only analysis is not blocked by a stale plan. It does not duplicate the long-session anchor and recall, checklist generation or post-turn auto review, or the running-tasks display. Root sessions only. Checks use the session shell under its sandbox; the blind review makes an additional model request. Use /verify status to inspect and /verify gate off to disable the gate for this session."
+  }
+}

@@ -1,0 +1,9 @@
+- insert:
+    - id: session-cognition
+      name: '@local/session-cognition'
+      config:
+        enabled: true
+        contextBudgetChars: 3600
+        maxInjectedGoals: 12
+        maxInjectedNotes: 18
+        rootOnly: true

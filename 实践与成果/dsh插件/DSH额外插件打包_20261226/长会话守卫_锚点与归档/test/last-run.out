@@ -1,0 +1,25 @@
+PASS execute-command detection
+PASS config resolution
+PASS anchor patch validation and merge
+PASS anchor card stays bounded and escapes closing delimiter
+PASS fold keeps first user messages and ignores longguard tool calls
+PASS recall finds pre-compaction text and compaction summary
+PASS recall prefers authoritative user text over repeated tool output
+PASS replay of the real failing turns would trigger the guard on turns 324/325, not 326
+PASS short session has no anchor injection
+PASS long session injects anchor card with initial request
+PASS anchor tools write, read, and activate injection
+PASS execution guard steers zero-tool execute turns and caps nudges
+PASS completion guard steers tool-using turns until structured completion
+PASS completion guard uses the structured signal, not assistant wording
+PASS completion guard caps continuation per turn
+PASS ask_user_question is an allowed stop for the completion guard
+PASS guard does not trigger on non-execute or aborted turns
+PASS guard does not steer common negated or interrogative commands
+PASS guard steers common polite or connective execution commands
+PASS longguard management tools do not count as execution work
+PASS subagent sessions are ignored
+PASS recall tool and /longguard commands work
+PASS global injectEnabled=false blocks /longguard on and reports switches accurately
+
+23 passed, 0 failed

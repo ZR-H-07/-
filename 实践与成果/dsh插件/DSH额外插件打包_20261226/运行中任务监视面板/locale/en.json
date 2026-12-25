@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Running tasks",
+    "description": "Shows the current session's running agents and in-flight tool calls above the message composer, including synchronous shell commands and parallel subagents, with elapsed time. Expands when tools or subagents start and collapses again when work ends. Refreshes every 0.5 seconds while active (1 second when idle; paused in background tabs). Very short tool calls may fall between refreshes; external subagents appear without tool detail."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Global commands",
+    "description": "Enforces the global rules that can be checked mechanically: a source checklist must exist before workspace writes, no new files or folders directly at a drive root, and docx/pdf/xlsx/pptx outputs must stay inside the workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}

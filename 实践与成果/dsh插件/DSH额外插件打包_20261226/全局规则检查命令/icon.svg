@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="全局命令">
+  <rect x="6" y="6" width="52" height="52" rx="10" fill="#1f6feb"/>
+  <rect x="16" y="16" width="32" height="7" rx="3.5" fill="#ffffff" opacity="0.92"/>
+  <rect x="16" y="29" width="32" height="7" rx="3.5" fill="#ffffff" opacity="0.75"/>
+  <rect x="16" y="42" width="20" height="7" rx="3.5" fill="#ffffff" opacity="0.55"/>
+  <path d="M40 45.5l3.2 3.2 6.3-6.6" fill="none" stroke="#7ee787" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

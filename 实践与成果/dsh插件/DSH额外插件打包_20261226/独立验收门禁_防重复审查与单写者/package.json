@@ -1,0 +1,31 @@
+{
+  "name": "@local/verification-gate",
+  "version": "1.14.0",
+  "private": true,
+  "description": "本地确定性验收：快照绑定、相同结果复用、停滞止损、受阻上报与会话级策略",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/run.mjs && node test/integration.mjs && node test/scope.mjs && node --test test/auto-router.test.mjs"
+  }
+}

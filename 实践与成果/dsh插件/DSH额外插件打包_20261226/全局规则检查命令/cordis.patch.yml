@@ -1,0 +1,22 @@
+# 全局规则 bundle 补丁。
+# 第一部分插入本插件；第二部分把出厂默认关闭的行打开。
+
+- insert:
+    - id: global-commands
+      name: '@local/global-commands'
+      config:
+        enforce: true
+        autoReview: true
+        maxAutoReviews: 2
+
+# 以下为按用户要求启用的出厂默认关闭项。
+- id: fs-observation-policy
+  disabled: false
+
+- id: tool-bash
+  disabled: false
+
+# bash-sandbox 与 pwsh-sandbox 抢同一个 shell 服务，Windows 上启用会激活失败，
+# 因此保持出厂状态（bash 工具经 pwsh-sandbox 提供的 shell 工作）。
+- id: tool-plugin-market
+  disabled: false

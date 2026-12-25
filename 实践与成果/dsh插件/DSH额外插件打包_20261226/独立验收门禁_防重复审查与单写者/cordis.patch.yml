@@ -1,0 +1,24 @@
+- insert:
+    - id: verification-gate
+      name: '@local/verification-gate'
+      config:
+        enforce: true
+        rootOnly: true
+        requireBlindReview: true
+        requireChecklistCoverage: true
+        gateShell: auto
+        checkTimeoutMs: 120000
+        reviewTimeoutMs: 600000
+        maxChecks: 30
+        maxCheckOutputChars: 4000
+        sourceMessageLimit: 8
+        sourceMessageChars: 1500
+        sourceTotalChars: 12000
+        reviewOutputChars: 6000
+        nudgeMax: 5
+        nudgeWhenLongguardPresent: false
+        requirePlanBeforeWork: false
+        gateWithoutPlan: true
+        autoPinMessages: true
+        injectPinnedFacts: true
+        pinnedFactsMaxChars: 8000

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Long-session guard",
+    "description": "Keeps a task anchor and recalls compacted history for long conversations. After an execution order it tries to continue a text-only turn; a turn that used work tools is asked to call longguard_task_complete, and the guard tries to continue until then (released when the user aborts, the per-turn cap is reached, or ask_user_question is used). The anchor is injected after 20 turns, at 20% context pressure, after compaction, or once an anchor exists. Data stays local; no network. Use /longguard to inspect, clear or recall, and /longguard off to pause injection for this session; disable the plugin in Plugins or see the README for settings. Runtime messages are currently Chinese."
+  }
+}

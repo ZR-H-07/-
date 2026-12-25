@@ -1,0 +1,28 @@
+{
+  "name": "@local/long-session-guard",
+  "version": "1.2.1",
+  "private": true,
+  "description": "长会话记忆：任务锚点、历史回查、任务 epoch 归档与可选完成去向记录",
+  "type": "module",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

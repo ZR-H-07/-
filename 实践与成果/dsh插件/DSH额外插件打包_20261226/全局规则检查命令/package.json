@@ -1,0 +1,27 @@
+{
+  "name": "@local/global-commands",
+  "version": "1.0.1",
+  "private": true,
+  "description": "全局命令：强制检查全局规则（源清单存在、盘符根目录、产物位置）",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  }
+}

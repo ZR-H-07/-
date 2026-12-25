@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "全局命令",
+    "description": "强制检查全局规则：写工作区文件前必须有源清单、禁止盘符根目录直接新建、docx/pdf/xlsx/pptx 必须落在工作区；另提供 /checklist、/acceptance、/violation、/gate 四个命令。",
+    "detail": "docs/DETAIL.md"
+  }
+}

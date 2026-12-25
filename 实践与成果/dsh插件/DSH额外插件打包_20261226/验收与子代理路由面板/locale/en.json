@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Verification and subagent routing",
+    "description": "Session-scoped verification tiers, an explicit read-only mode, and a subagent permission. Hard constraints are read by the tool guard; routing preferences are advisory and never promise automatic splitting or dispatch. Final acceptance or an honest blocked report is allowed; identical checks are cached and stagnant failures stop."
+  }
+}
